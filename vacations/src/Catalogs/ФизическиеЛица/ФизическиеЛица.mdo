@@ -270,6 +270,21 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="dc6bd492-25e8-4f04-b467-1926295a905e">
+    <name>СкрыватьВОбщемГрафике</name>
+    <synonym>
+      <key>ru</key>
+      <value>Скрывать в общем графике</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="572fefaa-db5f-4c46-8a39-1435de6b0bec">
     <name>ФормаЭлемента</name>
     <synonym>
